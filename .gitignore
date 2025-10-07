@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+
+# Environment variables
+.env
+*.env
+
+# IDEs / Editors
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database / vector store
+db/
+db_chroma/
